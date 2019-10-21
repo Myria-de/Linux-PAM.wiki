@@ -6,7 +6,8 @@ Wenn Sie den Rechner gestartet haben, erscheint im Normalfall ein Anmeldebildsch
 ## 1. Automatische Anmeldung aktivieren
 Muss der PC nicht vor unbefugtem Zugriff geschützt werden, verwenden Sie die automatische Anmeldung. Eine Option dafür finden Sie bereits bei der Installation etwa von Ubuntu. Im Dialog „Wer sind Sie?“ können Sie zwischen „Automatisch anmelden“ und „Passwort zum Anmelden verwenden“ wählen. Solche vereinfachte Anmeldung lässt sich auch nachträglich aktivieren. Nutzer von Ubuntu klicken auf das Icon rechts oben im Bildschirm, dann auf den Benutzernamen und „Kontoeinstellungen“. Klicken Sie dann auf „Entsperren“, geben Sie Ihr Passwort ein und bestätigen Sie per Klick auf „Anmelden“. Wählen Sie dann den Systembenutzer aus, der sich automatisch anmelden darf, und setzen Sie den Schalter hinter „Automatische Anmeldung“ auf „An“.
 
-
+![Schnellere Anmeldung: Ist die „Automatische Anmeldung“ aktiviert, müssen Sie kein Passwort eintippen. Die Konfiguration ist jedoch nur sicheren Umgebungen empfehlenswert.](https://www.myria.de/dfiles/Images/104_00_Autologin.png)
+_Schnellere Anmeldung: Ist die „Automatische Anmeldung“ aktiviert, müssen Sie kein Passwort eintippen. Die Konfiguration ist jedoch nur sicheren Umgebungen empfehlenswert._
 
 ## 2. Anmeldung ohne Passwort konfigurieren
 Benutzer können sich auch ohne Passwort anmelden. Es genügt ein Klick auf den Benutzernamen im Anmeldebildschirm. Die Konfiguration sollten Sie aber nur für Standardbenutzer vornehmen, weil unter Ubuntu bei der passwortlosen Anmeldung keine Sitzungsauswahl im Anmeldebildschirm erfolgen kann und die Legitimierung als Systemverwalter fehlschlägt, auch wenn der Benutzer zur Gruppe der Systemverwalter gehört.
