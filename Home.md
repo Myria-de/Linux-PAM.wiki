@@ -6,6 +6,8 @@ Wenn Sie den Rechner gestartet haben, erscheint im Normalfall ein Anmeldebildsch
 ## 1. Automatische Anmeldung aktivieren
 Muss der PC nicht vor unbefugtem Zugriff geschützt werden, verwenden Sie die automatische Anmeldung. Eine Option dafür finden Sie bereits bei der Installation etwa von Ubuntu. Im Dialog „Wer sind Sie?“ können Sie zwischen „Automatisch anmelden“ und „Passwort zum Anmelden verwenden“ wählen. Solche vereinfachte Anmeldung lässt sich auch nachträglich aktivieren. Nutzer von Ubuntu klicken auf das Icon rechts oben im Bildschirm, dann auf den Benutzernamen und „Kontoeinstellungen“. Klicken Sie dann auf „Entsperren“, geben Sie Ihr Passwort ein und bestätigen Sie per Klick auf „Anmelden“. Wählen Sie dann den Systembenutzer aus, der sich automatisch anmelden darf, und setzen Sie den Schalter hinter „Automatische Anmeldung“ auf „An“.
 
+
+
 ## 2. Anmeldung ohne Passwort konfigurieren
 Benutzer können sich auch ohne Passwort anmelden. Es genügt ein Klick auf den Benutzernamen im Anmeldebildschirm. Die Konfiguration sollten Sie aber nur für Standardbenutzer vornehmen, weil unter Ubuntu bei der passwortlosen Anmeldung keine Sitzungsauswahl im Anmeldebildschirm erfolgen kann und die Legitimierung als Systemverwalter fehlschlägt, auch wenn der Benutzer zur Gruppe der Systemverwalter gehört.
 Installieren Sie unter Ubuntu in einem Terminalfenster (Strg-Alt-T) zuerst ein zusätzliches Konfigurationstool für Benutzer und Gruppen:
@@ -155,3 +157,12 @@ Ebenfalls praktisch ist ein Smartphone, das sich über Bluetooth mit dem PC verb
 ## Passwörter und Verschlüsselung
 **Mobile Geräte können schnell in fremde Hände geraten.** Sie sollten diese mit einem komplexeren Passwort oder Zwei-Faktor-Authentifizierung absichern (siehe Punkt 7). Jedoch auch das schützt Ihre Daten nur unzureichend. Mehr Sicherheit bietet die Verschlüsselung der Festplatte, wie auf Seite 60 beschrieben. Das Passwort zur Entschlüsselung sollte ausreichend kompliziert sein. Sie müssen es aber nur beim Systemstart eintippen. Für die Anmeldung beim System konfigurieren Sie das Auto-Log-in oder eine andere in diesem Artikel beschriebene Methode.
 
+**Hinweis:** Das Copyright für diesen Artikel liegt bei
+
+IT Media Publishing GmbH & Co. KG 
+
+Gotthardstr. 42, 80686 München 
+
+E-Mail: info@it-media.de  
+
+https://www.it-media.de
