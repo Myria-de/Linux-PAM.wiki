@@ -203,7 +203,7 @@ Das erste Kommando konfiguriert den Yubikey für das Challenge-Response-Verfahre
 **Schritt 3:** Jetzt müssen Sie die Anmeldung über den Yubikey noch in die Linux-Anmeldung einbauen. Erstellen Sie (als root) die Textdatei „/etc/pam.d/inc_yubikey“ mit diesen vier Zeilen:
 
     auth required pam_yubico.so mode=challenge-response
-    auth [success=1 default=ignore] pam_unix.so	try_first_pass
+    auth [success=1 default=ignore] pam_unix.so try_first_pass
     auth requisite pam_deny.so
     auth required pam_permit.so`
 
